@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'Mansalva';
+    src: url('Mansalva-Regular.woff2') format('woff2'),
+        url('Mansalva-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
